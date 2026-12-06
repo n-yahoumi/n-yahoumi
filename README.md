@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hi, I'm Nassim Yahoumi 👋
 
-<!--
-**n-yahoumi/n-yahoumi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electronic trading (FX) · Market microstructure · Quantitative research**
 
-Here are some ideas to get you started:
+I work at the intersection of **front-office electronic trading** and **quantitative research**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 **Today:** FX eTrading Client Engagement Project Manager at a Tier-1 investment bank (Paris)
+- 🏦 **Before:** Squad Leader, Rates, at a French investment bank (team of 10)
+- 🔬 **Research:** optimal **market making** under **stochastic latency** and **queue priority**, with a focus on **reinforcement learning**
+- 🎓 MBA, ESLSCA
+
+---
+
+#### 🔬 Research interests
+- Market making & inventory risk
+- Latency modelling & limit order book queue dynamics
+- Reinforcement learning for trading
+- FX market microstructure
+
+#### 🛠️ Tools
+`Python` · `NumPy` · `pandas` · `SQL` · `Git`
+
+---
+
+#### 📫 Get in touch
+- LinkedIn: [linkedin.com/in/YOUR-PROFILE](https://www.linkedin.com/in/YOUR-PROFILE)
+- ORCID: *coming soon*
