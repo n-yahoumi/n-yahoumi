@@ -23,5 +23,5 @@ I work at the intersection of **front-office electronic trading** and **quantita
 ---
 
 #### 📫 Get in touch
-- LinkedIn: [linkedin.com/in/YOUR-PROFILE](https://www.linkedin.com/in/YOUR-PROFILE)
+- LinkedIn: https://www.linkedin.com/in/nassim-yahoumi-mba-b43427254/
 - ORCID: *coming soon*
